@@ -30,7 +30,6 @@ jobs:
       options:
         memory: 4G
         vcpu: 2
-        template: vga-vnc.tt2
     -
       use_module: Kanku::Handler::PrepareSSH
     -
